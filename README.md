@@ -1,5 +1,7 @@
 # 远方 · Distance
 
+[中文注释导读](#中文注释导读) · [GPL-3.0-only](LICENSE)
+
 一款用双耳空间声音寻找地理方向的手机应用。把一句话和一个地方关联起来，戴上耳机，手持手机慢慢转身。方向对准时，旋律和话语逐渐清晰。两位朋友还可以选择开启共同聆听。
 
 这是课堂展示 1.0 的独立源码版。保留转身、选城、聆听、区域分享和共同聆听。使用项目早期的 64 条话语，未收录后来选自 LCCC 的 240 条外部对话，因此开场台词和后续接话与展览版有差异。Android 包名独立，请使用新存档。仓库不包含演示服务器配置、设备身份、安装包和第三方插件二进制。
@@ -44,6 +46,14 @@ npm install --no-save --package-lock=false @electric-sql/pglite@0.6.4
 node Tools/Distance/Supabase/test-areas.cjs
 node Tools/Distance/Supabase/test-mutual.cjs
 ```
+
+## 代码许可
+
+Copyright © 2026 LunCRS
+
+本仓库中由 LunCRS 编写的《远方》源代码采用 [GNU 通用公共许可证第 3 版](LICENSE)（SPDX 标识符 `GPL-3.0-only`）。你可以依照该许可证使用、修改和再分发代码。本程序按原样提供，不附带任何担保。
+
+此声明适用于作者自有代码。Unity 编辑器与运行时、外部插件、字体、地理数据及其他第三方材料仍遵循各自的授权条款。
 
 ## 素材和依赖
 
