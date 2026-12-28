@@ -1,0 +1,3 @@
+City representative points © GeoNames contributors, https://www.geonames.org/
+Licensed under Creative Commons Attribution 4.0, https://creativecommons.org/licenses/by/4.0/
+Via geonamescache 3.0.2. Selection of 34 GeoNames IDs for North and 6 additional cities for Journey, simplified Chinese labels and WGS84 coordinates rounded to 5 decimals. Offline listening demo only.
